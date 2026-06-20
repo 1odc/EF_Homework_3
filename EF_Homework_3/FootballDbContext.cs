@@ -13,10 +13,16 @@ namespace EF_Homework_3
         public DbSet<Player> Players { get; set; }
         public DbSet<Match> Matches { get; set; }
 
+        public FootballDbContext() { }
+        public FootballDbContext(DbContextOptions<FootballDbContext> options) : base(options) { }
+
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer(
-                @"Server=(localdb)\MSSQLLocalDB;Database=SpainFootballDbThird;Trusted_Connection=True;");
+            if (!optionsBuilder.IsConfigured)
+            {
+                optionsBuilder.UseSqlServer(
+                    @"Server=(localdb)\MSSQLLocalDB;Database=SpainFootballDbThird;Trusted_Connection=True;");
+            }
         }
     }
 }

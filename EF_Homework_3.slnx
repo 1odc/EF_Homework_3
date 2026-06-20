@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Ef_Homework_3.Tests/Ef_Homework_3.Tests.csproj" Id="552bfb28-01ae-4246-aaf5-7a1b2d5043e9" />
   <Project Path="EF_Homework_3/EF_Homework_3.csproj" />
 </Solution>
